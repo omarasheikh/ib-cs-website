@@ -1,0 +1,1 @@
+Public assets such as images, icons and downloadable PDFs can be stored in this folder.
